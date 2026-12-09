@@ -1,20 +1,20 @@
 {
-  "name": "geoarrow_types",
-  "package": "geoarrow-types",
-  "version": "1.0.0",
-  "title": "مكتبة geoarrow_types — مكتبة geoarrow للغة APL للغة APL",
-  "description": "مكتبة geoarrow للغة APL. كلمات عربية للغة APL تلف حزمة geoarrow.",
-  "entry": "geoarrow_types_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "geoarrow-types"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "geoarrow_types"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-geoarrow_types"
+ "name": "geoarrow_types",
+ "package": "geoarrow-types",
+ "version": "1.0.0",
+ "title": "مكتبة geoarrow_types للغة APL",
+ "description": "مكتبة geoarrow للغة APL. كلمات عربية للغة APL تلف حزمة geoarrow.",
+ "entry": "geoarrow_types_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "geoarrow-types"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "geoarrow_types"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-geoarrow_types"
 }
